@@ -1,4 +1,4 @@
-Welcome to the tec-Sonic-Screwdriver wiki!
+Welcome to the tec-SSDR wiki!
 
 
 ## Introduction
