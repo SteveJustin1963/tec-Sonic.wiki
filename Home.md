@@ -4,8 +4,7 @@
 ![download](https://user-images.githubusercontent.com/58069246/195087862-04947bb5-eb4a-42a5-a2f0-19a461c97a7e.jpg)
 ![images](https://user-images.githubusercontent.com/58069246/195088663-ca1a45bb-11af-46dd-a71f-1f527786d716.jpg)
 
-### project
-Let's be realistic, it's not feasible to replicate many of the technologies seen in Doctor Who. Instead, let's focus on practical and achievable goals. We will use the TEC-1 test to evaluate the setup of ultrasonic devices operating at frequencies above 20 kHz.
+
 
 ### 1. Ultrasonic screwdriver 
 
